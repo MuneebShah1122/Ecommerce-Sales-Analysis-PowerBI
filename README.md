@@ -16,7 +16,6 @@ This project focuses on analyzing e-commerce sales data using Microsoft Power BI
 - DAX
 - Data Visualization
 - Data Cleaning and Transformation
-![Uploading 1796121007228.jpg…]()
 
 ## Dashboard Features
 - Interactive sales analysis.
